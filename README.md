@@ -53,7 +53,6 @@ Além disso, a disciplina aborda a **aplicação prática da IA** em diferentes 
 
 ## 🛠️ Ferramentas Utilizadas
 
-- ChatGPT
 - APIs de Inteligência Artificial
 - Ferramentas de automação
 - Plataformas de desenvolvimento
